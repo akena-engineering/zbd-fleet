@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>ZBD Fleet Log: ZBD's Lightning fleet, from the outside, rebuilt from public data</title>
+  <defs>
+    <linearGradient id="stage" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0822f5" />
+      <stop offset="0.6" stop-color="#0619c4" />
+      <stop offset="1" stop-color="#030a52" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#466eff" stop-opacity="0.45" />
+      <stop offset="1" stop-color="#466eff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="frost" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#dff1ff" stroke-opacity="0.35" stroke-width="1.2" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#stage)" />
+  <rect width="1280" height="320" rx="24" fill="url(#glow)" />
+  <!-- Brand mark: a bolt that splits into the four nodes of the rotation -->
+  <g transform="translate(72 72) scale(2)">
+    <path d="M18.5 2 9 15h6.5L13 21h6L23 9h-6.5z" fill="#ffffff" />
+    <g stroke-width="1.6" stroke-linecap="round">
+      <path d="M16 21.5 5 28" stroke="#8fa0ff" />
+      <path d="M16 21.5 12.3 28" stroke="#b6fb48" />
+      <path d="M16 21.5 19.7 28" stroke="#a3d8ff" />
+      <path d="M16 21.5 27 28" stroke="#d1a8ff" />
+    </g>
+    <circle cx="5" cy="28.6" r="2.2" fill="#8fa0ff" />
+    <circle cx="12.3" cy="28.6" r="2.2" fill="#b6fb48" />
+    <circle cx="19.7" cy="28.6" r="2.2" fill="#a3d8ff" />
+    <circle cx="27" cy="28.6" r="2.2" fill="#d1a8ff" />
+  </g>
+  <text x="156" y="124" font-size="58" font-weight="600" letter-spacing="-1.5" fill="#ffffff">ZBD Fleet Log</text>
+  <text x="72" y="206" font-size="26" fill="#ffffff">Your Lightning fleet, from the outside:</text>
+  <text x="72" y="242" font-size="26" fill="#b4bde8">four nodes, six years, every close.</text>
+  <!-- Stylised stacked liquidity, one band per node; the hatched tail is rebuilt from the chain -->
+  <g transform="translate(660 70)">
+    <path d="M0 200 L40 196 L80 188 L120 170 L160 140 L200 120 L240 112 L280 96 L320 70 L360 84 L400 120 L440 124 L480 118 L520 132 L540 136 L540 200 Z" fill="#b6fb48" fill-opacity="0.88" />
+    <path d="M0 200 L40 197 L80 190 L120 176 L160 152 L200 136 L240 130 L280 116 L320 94 L360 106 L400 138 L440 142 L480 136 L520 148 L540 152 L540 200 Z" fill="#a3d8ff" fill-opacity="0.9" />
+    <path d="M0 200 L40 198 L80 193 L120 184 L160 166 L200 156 L240 152 L280 140 L320 122 L360 132 L400 158 L440 160 L480 154 L520 162 L540 166 L540 200 Z" fill="#d1a8ff" fill-opacity="0.9" />
+    <path d="M0 200 L40 200 L80 199 L120 196 L160 184 L200 178 L240 176 L280 170 L320 160 L360 166 L400 180 L440 180 L480 178 L520 182 L540 184 L540 200 Z" fill="#8fa0ff" fill-opacity="0.92" />
+    <rect x="490" y="40" width="50" height="160" fill="url(#frost)" />
+    <line x1="490" y1="30" x2="490" y2="200" stroke="#dff1ff" stroke-opacity="0.7" stroke-dasharray="4 4" />
+    <line x1="0" y1="200" x2="540" y2="200" stroke="#a3d8ff" stroke-opacity="0.18" />
+  </g>
+</svg>
